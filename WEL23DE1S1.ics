@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WEL23DE1S1
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3dbf1e404b4cb4dcc16df291@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260914T095000
+DTEND;TZID=Europe/Warsaw:20260914T112500
+SUMMARY:Jaee (Ep)
+LOCATION:315b S
+DESCRIPTION:Jakość energii elektrycznej\nRodzaj: egzamin poprawkowy\nNr 
+ zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a85e62dc2eb0afb46820bed7@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T095000
+DTEND;TZID=Europe/Warsaw:20260915T112500
+SUMMARY:Euel (Zp.)
+LOCATION:315a S
+DESCRIPTION:Eksploatacja urządzeń elektroenergetycznych\nRodzaj: zalicze
+ nie poprawkowe\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f0d42786428704e92bd60f32@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T114000
+DTEND;TZID=Europe/Warsaw:20260915T131500
+SUMMARY:Cps (Zp.)
+LOCATION:73b S
+DESCRIPTION:Cyfrowe przetwarzanie sygnałów\nRodzaj: zaliczenie poprawkow
+ e\nProwadzący: prof.dr hab. Osowski Stanisław\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:af31c2016ed3c1953e9f9920@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260916T133000
+DTEND;TZID=Europe/Warsaw:20260916T150500
+SUMMARY:GosE (Ep)
+LOCATION:315b S
+DESCRIPTION:Gospodarka energetyczna\nRodzaj: egzamin poprawkowy\nNr zaję
+ ć: 1/1\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:aaa80ac017025f1c6cc50f5d@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T095000
+DTEND;TZID=Europe/Warsaw:20260917T112500
+SUMMARY:Ośwe (Zp.)
+LOCATION:120 45
+DESCRIPTION:Ochrona środowiska w energetyce\nRodzaj: zaliczenie poprawkow
+ e\nProwadzący: dr inż. Osuchowski Łukasz\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:213340f3336e91ff4e0d6e95@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T114000
+DTEND;TZID=Europe/Warsaw:20260917T131500
+SUMMARY:GśpW (Zp.)
+LOCATION:062 S
+DESCRIPTION:Graficzne środowisko programistyczne PW\nRodzaj: zaliczenie p
+ oprawkowe\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:8d49ee1bcc0c4e831ffbe650@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260918T095000
+DTEND;TZID=Europe/Warsaw:20260918T112500
+SUMMARY:Soie PW (Zp.)
+LOCATION:315a S
+DESCRIPTION:Systemy ochrony infrastruktury energetycznej PW\nRodzaj: zalic
+ zenie poprawkowe\nProwadzący: prof. dr hab. inż. Rosiński Adam\nNr zaj
+ ęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d7c1ee5b8e2ed8b06f8e1c81@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260918T114000
+DTEND;TZID=Europe/Warsaw:20260918T131500
+SUMMARY:Temi (Zp.)
+LOCATION:116 45
+DESCRIPTION:Technika mikroprocesorowa\nRodzaj: zaliczenie poprawkowe\nNr z
+ ajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:04df3fd376cdd3c6ef53890f@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260921T095000
+DTEND;TZID=Europe/Warsaw:20260921T112500
+SUMMARY:Iien (Zp.)
+LOCATION:73b S
+DESCRIPTION:Inteligentne instalacje elektryczne\nRodzaj: zaliczenie popraw
+ kowe\nProwadzący: dr hab. inż. Suproniuk Marek\nNr zajęć: 1/1\nBlok: 
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:729dba016ee3ccd68bca5901@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260922T114000
+DTEND;TZID=Europe/Warsaw:20260922T131500
+SUMMARY:Pkem (Ep)
+LOCATION:315a S
+DESCRIPTION:Podstawy konstrukcji elektromechanicznych\nRodzaj: egzamin pop
+ rawkowy\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+END:VCALENDAR

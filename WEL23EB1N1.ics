@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WEL23EB1N1
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:84b9114ab5795d7169428f77@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260919T080000
+DTEND;TZID=Europe/Warsaw:20260919T093500
+SUMMARY:Psbi (Zp.)
+LOCATION:315a S
+DESCRIPTION:Przetwarzanie sygnałów biometrycznych\nRodzaj: zaliczenie po
+ prawkowe\nProwadzący: dr inż. Majda-Zdancewicz Ewelina\nNr zajęć: 1/1
+ \nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:aab4a6e74cd0957badf53297@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260919T095000
+DTEND;TZID=Europe/Warsaw:20260919T112500
+SUMMARY:Iie (Zp.)
+LOCATION:315a S
+DESCRIPTION:Inteligentne instalacje elektryczne PW\nRodzaj: zaliczenie pop
+ rawkowe\nProwadzący: dr hab. inż. Suproniuk Marek\nNr zajęć: 1/1\nBlo
+ k: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d2ea262580b92abee8a8aeff@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260919T114000
+DTEND;TZID=Europe/Warsaw:20260919T131500
+SUMMARY:Tkw (Zp.)
+LOCATION:315a S
+DESCRIPTION:Technika komputerów wbudowanych\nRodzaj: zaliczenie poprawkow
+ e\nProwadzący: mgr inż. Nitecki Grzegorz\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:1a7e3439447dc0039550df8d@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260919T133000
+DTEND;TZID=Europe/Warsaw:20260919T150500
+SUMMARY:PsA (Ep)
+LOCATION:315a S
+DESCRIPTION:Projektowanie systemów alarmowych\nRodzaj: egzamin poprawkowy
+ \nNr zajęć: 1/1\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:8034440456eedfdae9f7bad2@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260919T152000
+DTEND;TZID=Europe/Warsaw:20260919T165500
+SUMMARY:Gjśp (Zp.)
+LOCATION:062 S
+DESCRIPTION:Graficzne języki i środowiska programistyczne PW\nRodzaj: za
+ liczenie poprawkowe\nNr zajęć: 1/1\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:32e1822418aab28a7feb18fb@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260920T080000
+DTEND;TZID=Europe/Warsaw:20260920T093500
+SUMMARY:Opp (Zp.)
+LOCATION:315a S
+DESCRIPTION:Ochrona przeciwpożarowa\nRodzaj: zaliczenie poprawkowe\nNr za
+ jęć: 1/1\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:1318db417f9dca1a3c4b9d94@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260920T095000
+DTEND;TZID=Europe/Warsaw:20260920T112500
+SUMMARY:Mowi (Ep)
+LOCATION:315a S
+DESCRIPTION:Monitoring wizyjny\nRodzaj: egzamin poprawkowy\nNr zajęć: 1/
+ 1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:bdec4f53603bb3a5a913a897@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260920T114000
+DTEND;TZID=Europe/Warsaw:20260920T131500
+SUMMARY:EsB (Zp.)
+LOCATION:315a S
+DESCRIPTION:Eksploatacja systemów bezpieczeństwa\nRodzaj: zaliczenie pop
+ rawkowe\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d407e697cfcc1cbb4bedbd@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260920T133000
+DTEND;TZID=Europe/Warsaw:20260920T150500
+SUMMARY:EiUA (Zp.)
+LOCATION:315a S
+DESCRIPTION:Elementy i układy automatyki\nRodzaj: zaliczenie poprawkowe\n
+ Prowadzący: dr inż. Olchowik Wiktor\nNr zajęć: 1/1\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:5f79487bcbfaab0b31d2d7fa@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260920T152000
+DTEND;TZID=Europe/Warsaw:20260920T165500
+SUMMARY:Socz (Zp.)
+LOCATION:315a S
+DESCRIPTION:Systemy operacyjne czasu rzeczywistego PW\nRodzaj: zaliczenie 
+ poprawkowe\nProwadzący: dr inż. Pietkiewicz Tadeusz\nNr zajęć: 1/1\nB
+ lok: 5
+END:VEVENT
+END:VCALENDAR

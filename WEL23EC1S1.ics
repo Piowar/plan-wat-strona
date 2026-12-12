@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WEL23EC1S1
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:54af6640f9de418382a886f1@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260914T114000
+DTEND;TZID=Europe/Warsaw:20260914T131500
+SUMMARY:Pdsp (Ep)
+LOCATION:119 45
+DESCRIPTION:Procesory DSP\nRodzaj: egzamin poprawkowy\nNr zajęć: 1/1\nBl
+ ok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:0b1466fd36ef0f4fbddf8346@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T095000
+DTEND;TZID=Europe/Warsaw:20260915T112500
+SUMMARY:Mocr (Zp.)
+LOCATION:117 45
+DESCRIPTION:Mikrosystemy operacyjne czasu rzeczywistego\nRodzaj: zaliczeni
+ e poprawkowe\nProwadzący: dr inż. Sondej Dominik\nNr zajęć: 1/1\nBlok
+ : 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0761b1c8df34b8cee7f56015@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T114000
+DTEND;TZID=Europe/Warsaw:20260915T131500
+SUMMARY:PaiW (Zp.)
+LOCATION:119 45
+DESCRIPTION:Programowanie aplikacji internetowych PW\nRodzaj: zaliczenie p
+ oprawkowe\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:e2d0766128b97bffaf24d519@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260916T095000
+DTEND;TZID=Europe/Warsaw:20260916T112500
+SUMMARY:Rsp (Zp.)
+LOCATION:119 45
+DESCRIPTION:Rozproszone systemy pomiarowe\nRodzaj: zaliczenie poprawkowe\n
+ Prowadzący: dr inż. Dąbal Paweł\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:79e5b96f7cbca67efc252865@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T095000
+DTEND;TZID=Europe/Warsaw:20260917T112500
+SUMMARY:SEN (Zp.)
+LOCATION:15 47
+DESCRIPTION:Systemy elektroniki noszonej\nRodzaj: zaliczenie poprawkowe\nP
+ rowadzący: dr hab. inż. Sondej Tadeusz\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:81ae6869bac7d765cd7bc009@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T114000
+DTEND;TZID=Europe/Warsaw:20260917T131500
+SUMMARY:Rdp (Zp.)
+LOCATION:3.3 75
+DESCRIPTION:Radio definiowane programowo\nRodzaj: zaliczenie poprawkowe\nP
+ rowadzący: prof. dr hab. inż. Gajewski Piotr\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:86cebefc898ba8402dffada3@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260918T095000
+DTEND;TZID=Europe/Warsaw:20260918T112500
+SUMMARY:Tium (Zp.)
+LOCATION:3.3 75
+DESCRIPTION:Techniki i urządzenia multimedialne\nRodzaj: zaliczenie popra
+ wkowe\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:02d10a127d8dcfb60d773628@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260918T114000
+DTEND;TZID=Europe/Warsaw:20260918T131500
+SUMMARY:Auf (Zp.)
+LOCATION:118 45
+DESCRIPTION:Aplikacje układów FPGA\nRodzaj: zaliczenie poprawkowe\nProwa
+ dzący: dr inż. Szymanowski Rafał\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:1e3de20dc9a7b9d362a1a149@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260921T095000
+DTEND;TZID=Europe/Warsaw:20260921T112500
+SUMMARY:PAM W (Zp.)
+LOCATION:115 47
+DESCRIPTION:Programowanie aplikacji mobilnych PW\nRodzaj: zaliczenie popra
+ wkowe\nProwadzący: mgr inż. Szadkowski Rafał\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:babd05dec5ccb87e19b11da6@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260922T095000
+DTEND;TZID=Europe/Warsaw:20260922T112500
+SUMMARY:BD (Zp.)
+LOCATION:117 45
+DESCRIPTION:Bazy danych\nRodzaj: zaliczenie poprawkowe\nProwadzący: dr ha
+ b. inż. Dudczyk Janusz\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:02f4eed310c4a02aff2805b0@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260922T114000
+DTEND;TZID=Europe/Warsaw:20260922T131500
+SUMMARY:Inrz (Zp.)
+LOCATION:118 45
+DESCRIPTION:Internet rzeczy\nRodzaj: zaliczenie poprawkowe\nProwadzący: d
+ r inż. Sieczkowski Krzysztof\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+END:VCALENDAR

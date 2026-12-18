@@ -1,0 +1,743 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WEL26E26S6
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b31df823c288803f7af719fe@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270201T080000
+DTEND;TZID=Europe/Warsaw:20270201T093500
+SUMMARY:GD (w)
+LOCATION:19 47
+DESCRIPTION:Godziny dyspozycyjne\nRodzaj: wykład\nProwadzący: dr inż. W
+ ojtuń Jarosław\nNr zajęć: 1/1\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7f64c6a2affd5b5360115317@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270201T095000
+DTEND;TZID=Europe/Warsaw:20270201T112500
+SUMMARY:Zpwr (w)
+LOCATION:19 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: wykład\
+ nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 1/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ed362955afceec2f2f0f4389@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270201T114000
+DTEND;TZID=Europe/Warsaw:20270201T131500
+SUMMARY:Zpwr (w)
+LOCATION:19 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: wykład\
+ nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 2/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:de2d97c8f4f6606e249395b6@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270201T133000
+DTEND;TZID=Europe/Warsaw:20270201T150500
+SUMMARY:Wsra (w)
+LOCATION:19 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: wykład\nProwadzący:
+  mgr inż. Szawłoga Tomasz\nNr zajęć: 1/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:b6633088108d642dcc787077@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270201T160000
+DTEND;TZID=Europe/Warsaw:20270201T173500
+SUMMARY:Wsra (w)
+LOCATION:19 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: wykład\nProwadzący:
+  mgr inż. Szawłoga Tomasz\nNr zajęć: 2/5\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:917d5f816833264a6ed4ef54@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270202T080000
+DTEND;TZID=Europe/Warsaw:20270202T093500
+SUMMARY:Wsdił (w)
+LOCATION:19 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 1/6\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:04a27a0cbf1bdd352e4cd6c8@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270202T095000
+DTEND;TZID=Europe/Warsaw:20270202T112500
+SUMMARY:Wsdił (w)
+LOCATION:19 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 2/6\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5d5850e74b98e26cd92376a7@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270202T114000
+DTEND;TZID=Europe/Warsaw:20270202T131500
+SUMMARY:Nlżp (w)
+LOCATION:19 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: wy
+ kład\nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 1/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:937083c552b0ac994ac9bd11@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270202T133000
+DTEND;TZID=Europe/Warsaw:20270202T150500
+SUMMARY:Nlżp (w)
+LOCATION:19 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: wy
+ kład\nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 2/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb68a82c72ff7f006c46a15@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270202T160000
+DTEND;TZID=Europe/Warsaw:20270202T173500
+SUMMARY:Zpwr (w)
+LOCATION:19 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: wykład\
+ nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 3/5\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:32b24166bf3183e11f879c80@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270203T080000
+DTEND;TZID=Europe/Warsaw:20270203T093500
+SUMMARY:Zpwr (w)
+LOCATION:15 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: wykład\
+ nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 4/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:be00dc4248760a3a893e2396@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270203T095000
+DTEND;TZID=Europe/Warsaw:20270203T112500
+SUMMARY:Zpwr (w)
+LOCATION:15 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: wykład\
+ nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 5/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:22145e4d460cbbc4574df56e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270203T114000
+DTEND;TZID=Europe/Warsaw:20270203T131500
+SUMMARY:Wsra (w)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: wykład\nProwadzący:
+  mgr inż. Szawłoga Tomasz\nNr zajęć: 3/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b93585a7d83f203737df180b@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270203T133000
+DTEND;TZID=Europe/Warsaw:20270203T150500
+SUMMARY:Wsra (w)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: wykład\nProwadzący:
+  mgr inż. Szawłoga Tomasz\nNr zajęć: 4/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0b3ea2efda849978de325279@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270203T160000
+DTEND;TZID=Europe/Warsaw:20270203T173500
+SUMMARY:Nlżp (w)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: wy
+ kład\nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 3/5\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:801fc4db274d86ac834eaeb1@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270204T080000
+DTEND;TZID=Europe/Warsaw:20270204T093500
+SUMMARY:Wsdił (w)
+LOCATION:15 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 3/6\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:206678ecd9f5cdf1c34cc90a@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270204T095000
+DTEND;TZID=Europe/Warsaw:20270204T112500
+SUMMARY:Wsdił (w)
+LOCATION:15 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 4/6\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b90a49e87f54fc63d84be62e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270204T114000
+DTEND;TZID=Europe/Warsaw:20270204T131500
+SUMMARY:Nlżp (w)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: wy
+ kład\nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 4/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:98540792afc34f6113ad6c17@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270204T133000
+DTEND;TZID=Europe/Warsaw:20270204T150500
+SUMMARY:Nlżp (w)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: wy
+ kład\nProwadzący: mgr inż. Szawłoga Tomasz\nNr zajęć: 5/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:ace9af1b3266d6355efd5ab6@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270204T160000
+DTEND;TZID=Europe/Warsaw:20270204T173500
+SUMMARY:Wsra (w)
+LOCATION:19 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: wykład\nProwadzący:
+  mgr inż. Szawłoga Tomasz\nNr zajęć: 5/5\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:8dca59393c2dd3cd31280445@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270205T080000
+DTEND;TZID=Europe/Warsaw:20270205T093500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 1/6\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:47adf00bd7a43c19ba7b980e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270205T095000
+DTEND;TZID=Europe/Warsaw:20270205T112500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 2/6\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a4165f53bc05b18afde2be37@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270205T114000
+DTEND;TZID=Europe/Warsaw:20270205T131500
+SUMMARY:Zpwr (L)
+LOCATION:15 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: laborato
+ rium\nNr zajęć: 1/3\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:99e71d47367b5bb7d6771c01@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270205T133000
+DTEND;TZID=Europe/Warsaw:20270205T150500
+SUMMARY:Zpwr (L)
+LOCATION:15 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: laborato
+ rium\nNr zajęć: 2/3\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:e8f36ea2f6df0ff397b0e7f7@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270205T160000
+DTEND;TZID=Europe/Warsaw:20270205T173500
+SUMMARY:Nlżp (ć)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: ć
+ wiczenia\nNr zajęć: 1/2\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:1dce635ebfa1f00082163ff1@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270208T080000
+DTEND;TZID=Europe/Warsaw:20270208T093500
+SUMMARY:Wsdił (w)
+LOCATION:15 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 5/6\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:28c7a673e673edb4900df99d@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270208T095000
+DTEND;TZID=Europe/Warsaw:20270208T112500
+SUMMARY:Wsdił (w)
+LOCATION:15 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: wykład\nProwadzący: mgr inż. Szawłoga Tomasz\
+ nNr zajęć: 6/6\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:86e6b61d97751c97a9ea5244@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270208T114000
+DTEND;TZID=Europe/Warsaw:20270208T131500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 3/6\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:5de750b89dc2be47cc646f7f@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270208T133000
+DTEND;TZID=Europe/Warsaw:20270208T150500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 4/6\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:057c0d4dc7b6c404ceaf4303@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270208T160000
+DTEND;TZID=Europe/Warsaw:20270208T173500
+SUMMARY:Nlżp (ć)
+LOCATION:19 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: ć
+ wiczenia\nNr zajęć: 2/2\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:b91bfcc2db5e5ba8d016063f@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270209T080000
+DTEND;TZID=Europe/Warsaw:20270209T093500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 5/6\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7136ee49f972cc800957ac05@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270209T095000
+DTEND;TZID=Europe/Warsaw:20270209T112500
+SUMMARY:Wsra (L)
+LOCATION:15 47
+DESCRIPTION:Wykrywanie sygnałów radiowych\nRodzaj: laboratorium\nNr zaj
+ ęć: 6/6\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e167a86de6740dcf521fb38f@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270209T114000
+DTEND;TZID=Europe/Warsaw:20270209T131500
+SUMMARY:Nlżp (L)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: la
+ boratorium\nNr zajęć: 1/4\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:1860fc0b0ce07833a35588d3@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270209T133000
+DTEND;TZID=Europe/Warsaw:20270209T150500
+SUMMARY:Nlżp (L)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: la
+ boratorium\nNr zajęć: 2/4\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:69e95238f545ec2dcc121fdd@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270209T160000
+DTEND;TZID=Europe/Warsaw:20270209T173500
+SUMMARY:Zpwr (L)
+LOCATION:15 47
+DESCRIPTION:Zasady prowadzenia Walki Radioelektronicznej\nRodzaj: laborato
+ rium\nNr zajęć: 3/3\nBlok: 5
+END:VEVENT
+BEGIN:VEVENT
+UID:884ef4989754ea5f55526bbf@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270210T080000
+DTEND;TZID=Europe/Warsaw:20270210T093500
+SUMMARY:Nlżp (L)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: la
+ boratorium\nNr zajęć: 3/4\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:6aa7dfed972f6839afd8fe01@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270210T095000
+DTEND;TZID=Europe/Warsaw:20270210T112500
+SUMMARY:Nlżp (L)
+LOCATION:15 47
+DESCRIPTION:Namierzanie i lokalizacja źródeł promieniowania\nRodzaj: la
+ boratorium\nNr zajęć: 4/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9a1c3d1e879c7dec75c913@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270210T114000
+DTEND;TZID=Europe/Warsaw:20270210T131500
+SUMMARY:Wsdił (S)
+LOCATION:15 47
+DESCRIPTION:Współczesne systemy dowodzenia i łączności w SZ rozpoznaw
+ alnych państw\nRodzaj: seminarium\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:f5ad3409ad1690279897d47e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270211T080000
+DTEND;TZID=Europe/Warsaw:20270211T093500
+SUMMARY:Apfe (w)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: wykład\
+ nProwadzący: dr inż. Bugaj Marek\nNr zajęć: 1/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7c817e524fca996885c8d018@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270211T095000
+DTEND;TZID=Europe/Warsaw:20270211T112500
+SUMMARY:Apfe (w)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: wykład\
+ nProwadzący: dr inż. Bugaj Marek\nNr zajęć: 2/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:443625e165676d9e235418ea@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270211T114000
+DTEND;TZID=Europe/Warsaw:20270211T131500
+SUMMARY:Pisr (w)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: wykład\
+ nProwadzący: dr inż. Orżanowski Tomasz\nNr zajęć: 1/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:9cba5055fff03bb5fad7f53e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270211T133000
+DTEND;TZID=Europe/Warsaw:20270211T150500
+SUMMARY:Pisr (w)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: wykład\
+ nProwadzący: dr inż. Orżanowski Tomasz\nNr zajęć: 2/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:ad0f515c6a283a69397a5690@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270212T080000
+DTEND;TZID=Europe/Warsaw:20270212T093500
+SUMMARY:Pisr (w)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: wykład\
+ nProwadzący: dr inż. Orżanowski Tomasz\nNr zajęć: 3/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:01a390659522c37aa05c5ed9@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270212T095000
+DTEND;TZID=Europe/Warsaw:20270212T112500
+SUMMARY:Pisr (w)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: wykład\
+ nProwadzący: dr inż. Orżanowski Tomasz\nNr zajęć: 4/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f07746465be6385732e88a86@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270212T114000
+DTEND;TZID=Europe/Warsaw:20270212T131500
+SUMMARY:Atsy (w)
+LOCATION:15 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: wykład\nProwadzący: d
+ r inż. Bugaj Jarosław\nNr zajęć: 1/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:e20dc3f6910ae77e9fb5a39b@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270212T133000
+DTEND;TZID=Europe/Warsaw:20270212T150500
+SUMMARY:Atsy (w)
+LOCATION:15 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: wykład\nProwadzący: d
+ r inż. Bugaj Jarosław\nNr zajęć: 2/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f10d5d67c7c6456a240ece@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270215T080000
+DTEND;TZID=Europe/Warsaw:20270215T093500
+SUMMARY:Apfe (w)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: wykład\
+ nProwadzący: dr inż. Bugaj Marek\nNr zajęć: 3/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:dc09a4cf33f14ddc694faa17@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270215T095000
+DTEND;TZID=Europe/Warsaw:20270215T112500
+SUMMARY:Atsy (w)
+LOCATION:15 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: wykład\nProwadzący: d
+ r inż. Bugaj Jarosław\nNr zajęć: 3/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:22dbe19037d2e8d6428b5492@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270215T114000
+DTEND;TZID=Europe/Warsaw:20270215T131500
+SUMMARY:Atsy (w)
+LOCATION:15 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: wykład\nProwadzący: d
+ r inż. Bugaj Jarosław\nNr zajęć: 4/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:72d29698c0b82a6a24ac8370@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270216T080000
+DTEND;TZID=Europe/Warsaw:20270216T093500
+SUMMARY:Pisr (w)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: wykład\
+ nProwadzący: dr inż. Orżanowski Tomasz\nNr zajęć: 5/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:d9586dda3e1320bb9c66c035@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270216T095000
+DTEND;TZID=Europe/Warsaw:20270216T112500
+SUMMARY:Pisr (ć)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: ćwiczen
+ ia\nNr zajęć: 1/2\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:1bb0fbc1cc4331d6438bb4d5@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270216T114000
+DTEND;TZID=Europe/Warsaw:20270216T131500
+SUMMARY:Atsy (w)
+LOCATION:15 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: wykład\nProwadzący: d
+ r inż. Bugaj Jarosław\nNr zajęć: 5/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:a6b1cbbd92401bc7a0dd3bfb@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270217T080000
+DTEND;TZID=Europe/Warsaw:20270217T093500
+SUMMARY:Apfe (w)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: wykład\
+ nProwadzący: dr inż. Bugaj Marek\nNr zajęć: 4/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:d8cd33129526f52a054501fe@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270217T095000
+DTEND;TZID=Europe/Warsaw:20270217T112500
+SUMMARY:Pisr (L)
+LOCATION:0.14 42
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: laborato
+ rium\nNr zajęć: 1/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a82e4c1d71142c9da629a8e9@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270217T114000
+DTEND;TZID=Europe/Warsaw:20270217T131500
+SUMMARY:Pisr (L)
+LOCATION:0.14 42
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: laborato
+ rium\nNr zajęć: 2/4\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:9a23920aebde59daaa9a6906@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270218T080000
+DTEND;TZID=Europe/Warsaw:20270218T093500
+SUMMARY:Atsy (ć)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: ćwiczenia\nProwadzący
+ : mgr inż. Górny Kamil\nNr zajęć: 1/2\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:842aaeb49c3c29246e64591e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270218T095000
+DTEND;TZID=Europe/Warsaw:20270218T112500
+SUMMARY:Atsy (L)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: laboratorium\nNr zaję
+ ć: 1/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:8a6ef7423bcebaffb08bbff0@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270218T114000
+DTEND;TZID=Europe/Warsaw:20270218T131500
+SUMMARY:Atsy (L)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: laboratorium\nNr zaję
+ ć: 2/4\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:20724f1ac20f0c72680b1d95@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270219T080000
+DTEND;TZID=Europe/Warsaw:20270219T093500
+SUMMARY:Atsy (ć)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: ćwiczenia\nProwadzący
+ : mgr inż. Górny Kamil\nNr zajęć: 2/2\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:60aadd52897846f32260dacb@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270219T095000
+DTEND;TZID=Europe/Warsaw:20270219T112500
+SUMMARY:Atsy (L)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: laboratorium\nNr zaję
+ ć: 3/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0ae85dc2795a563d57d8e8fe@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270219T114000
+DTEND;TZID=Europe/Warsaw:20270219T131500
+SUMMARY:Atsy (L)
+LOCATION:115 47
+DESCRIPTION:Analiza techniczna sygnałów\nRodzaj: laboratorium\nNr zaję
+ ć: 4/4\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:74804e28d5ecbdecb802940e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270222T080000
+DTEND;TZID=Europe/Warsaw:20270222T093500
+SUMMARY:Apfe (w)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: wykład\
+ nProwadzący: dr inż. Bugaj Marek\nNr zajęć: 5/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:89e1e556fc1d515e418edbee@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270222T095000
+DTEND;TZID=Europe/Warsaw:20270222T112500
+SUMMARY:Apfe (ć)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: ćwiczen
+ ia\nNr zajęć: 1/2\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d86ca95a81b261776e7e3a2a@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270223T080000
+DTEND;TZID=Europe/Warsaw:20270223T093500
+SUMMARY:Apfe (L)
+LOCATION:22 75
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: laborato
+ rium\nNr zajęć: 1/4\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a2a74cafb186d64bc6f1ff72@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270223T095000
+DTEND;TZID=Europe/Warsaw:20270223T112500
+SUMMARY:Apfe (L)
+LOCATION:22 75
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: laborato
+ rium\nNr zajęć: 2/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:334c86c29220b8479e3fb85e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270224T080000
+DTEND;TZID=Europe/Warsaw:20270224T093500
+SUMMARY:Pisr (ć)
+LOCATION:22 75
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: ćwiczen
+ ia\nNr zajęć: 2/2\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:b6393677965690f6eb5803bd@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270224T095000
+DTEND;TZID=Europe/Warsaw:20270224T112500
+SUMMARY:Apfe (ć)
+LOCATION:15 47
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: ćwiczen
+ ia\nNr zajęć: 2/2\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:807aa87f63b60921a369dab1@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270225T080000
+DTEND;TZID=Europe/Warsaw:20270225T093500
+SUMMARY:Apfe (L)
+LOCATION:22 75
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: laborato
+ rium\nNr zajęć: 3/4\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:fe310673c2eae57bbe969944@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270225T095000
+DTEND;TZID=Europe/Warsaw:20270225T112500
+SUMMARY:Apfe (L)
+LOCATION:22 75
+DESCRIPTION:Anteny i propagacja fal elektromagnetycznych\nRodzaj: laborato
+ rium\nNr zajęć: 4/4\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:e76ea2da4725c5817f0506c0@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270226T080000
+DTEND;TZID=Europe/Warsaw:20270226T093500
+SUMMARY:Pisr (L)
+LOCATION:0.14 42
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: laborato
+ rium\nNr zajęć: 3/4\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:676c0462bdbe8683102bfa5e@wat-plan
+DTSTAMP:20261211T124222Z
+DTSTART;TZID=Europe/Warsaw:20270226T095000
+DTEND;TZID=Europe/Warsaw:20270226T112500
+SUMMARY:Pisr (L)
+LOCATION:0.14 42
+DESCRIPTION:Podstawowe informacje o sygnałach radiowych\nRodzaj: laborato
+ rium\nNr zajęć: 4/4\nBlok: 2
+END:VEVENT
+END:VCALENDAR

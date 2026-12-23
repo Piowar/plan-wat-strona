@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WEL24EQ3S1
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c87fa46851edadc3855a2014@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260914T095000
+DTEND;TZID=Europe/Warsaw:20260914T112500
+SUMMARY:Prta (Ep)
+LOCATION:3.7 75
+DESCRIPTION:Podstawy radiokomunikacji i teorii anten\nRodzaj: egzamin popr
+ awkowy\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:339d290060300badc445bf07@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T095000
+DTEND;TZID=Europe/Warsaw:20260915T112500
+SUMMARY:PwJ (Zp.)
+LOCATION:2 45
+DESCRIPTION:Programowanie w języku Java\nRodzaj: zaliczenie poprawkowe\nP
+ rowadzący: dr inż. Poniecki Andrzej\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:1590c3ca49d9e0030aabc9aa@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260915T114000
+DTEND;TZID=Europe/Warsaw:20260915T131500
+SUMMARY:Prmi (Zp.)
+LOCATION:2 45
+DESCRIPTION:Programowanie mikrokontrolerów\nRodzaj: zaliczenie poprawkowe
+ \nProwadzący: dr hab. inż. Sondej Tadeusz\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:8636f771a3ad6ad8d5b7a201@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260916T114000
+DTEND;TZID=Europe/Warsaw:20260916T131500
+SUMMARY:Tmf (Ep)
+LOCATION:2 45
+DESCRIPTION:Technika mikrofalowa\nRodzaj: egzamin poprawkowy\nNr zajęć: 
+ 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:047bf65f9e1456aead82488f@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T095000
+DTEND;TZID=Europe/Warsaw:20260917T112500
+SUMMARY:Rspr (Zp.)
+LOCATION:2 45
+DESCRIPTION:Remote sensing principles\nRodzaj: zaliczenie poprawkowe\nProw
+ adzący: dr inż. Mały Dominik\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:4e8649ae6c2973d35b3181be@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260917T114000
+DTEND;TZID=Europe/Warsaw:20260917T131500
+SUMMARY:Sipu (Zp.)
+LOCATION:aE S
+DESCRIPTION:Symulacja i projektowanie układów\nRodzaj: zaliczenie popraw
+ kowe\nProwadzący: dr inż. Wiśnios Michał\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:00aab1e1b5915613cbf906ad@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260918T095000
+DTEND;TZID=Europe/Warsaw:20260918T112500
+SUMMARY:Me (Zp.)
+LOCATION:2 45
+DESCRIPTION:Miernictwo elektroniczne\nRodzaj: zaliczenie poprawkowe\nProwa
+ dzący: dr inż. Wawer Janusz\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a1eb5b922781648ecc18abd3@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260921T095000
+DTEND;TZID=Europe/Warsaw:20260921T112500
+SUMMARY:Pmd (Zp.)
+LOCATION:3.7 75
+DESCRIPTION:Podstawy modulacji i detekcji\nRodzaj: zaliczenie poprawkowe\n
+ Prowadzący: dr hab. inż. Kaniewski Piotr\nNr zajęć: 1/1\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd654c30e43f8a6ef6a25ba@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260921T114000
+DTEND;TZID=Europe/Warsaw:20260921T131500
+SUMMARY:Popt (Zp.)
+LOCATION:2 45
+DESCRIPTION:Podstawy optoelektroniki\nRodzaj: zaliczenie poprawkowe\nProwa
+ dzący: prof. dr hab. inż. Zając Andrzej\nNr zajęć: 1/1\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bc25d45e4d34016ee8bb1f40@wat-plan
+DTSTAMP:20261212T154026Z
+DTSTART;TZID=Europe/Warsaw:20260922T095000
+DTEND;TZID=Europe/Warsaw:20260922T112500
+SUMMARY:Sitd (Zp.)
+LOCATION:15 47
+DESCRIPTION:Systemy i techniki dostępowe\nRodzaj: zaliczenie poprawkowe\n
+ Nr zajęć: 1/1\nBlok: 2
+END:VEVENT
+END:VCALENDAR

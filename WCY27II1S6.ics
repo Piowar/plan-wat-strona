@@ -1,0 +1,388 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//wat_plan.py//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plan WCY27II1S6
+X-WR-TIMEZONE:Europe/Warsaw
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:53dc1713ea2f671cde4e25d9@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270208T080000
+DTEND;TZID=Europe/Warsaw:20270208T093500
+SUMMARY:Sws (Inne)
+LOCATION:klub WAT
+DESCRIPTION:Spotkanie organizacyjne\nRodzaj: inne\nNr zajęć: 1/1\nBlok: 
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:b00984e1197bb20d67c6b870@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270208T095000
+DTEND;TZID=Europe/Warsaw:20270208T112500
+SUMMARY:kso (w)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: wykład\nProwadz
+ ący: Laszko Łukasz\nNr zajęć: 1/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff5af5b13bee4d58e635e1c@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270208T114000
+DTEND;TZID=Europe/Warsaw:20270208T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 1/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:1f7f9627d6606ea33a2bdce0@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270208T133000
+DTEND;TZID=Europe/Warsaw:20270208T150500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 2/13\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:0523792f1e81e833cbdd3158@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270209T080000
+DTEND;TZID=Europe/Warsaw:20270209T093500
+SUMMARY:OIN (w)
+LOCATION:101 65
+DESCRIPTION:Ochrona informacji niejawnych\nRodzaj: wykład\nProwadzący: S
+ udujko Leszek\nNr zajęć: 1/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:3c2c600c10f51339c3b86dd2@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270209T095000
+DTEND;TZID=Europe/Warsaw:20270209T112500
+SUMMARY:OIN (w)
+LOCATION:101 65
+DESCRIPTION:Ochrona informacji niejawnych\nRodzaj: wykład\nProwadzący: S
+ udujko Leszek\nNr zajęć: 2/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:038d9e827adc8e441600eee8@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270209T114000
+DTEND;TZID=Europe/Warsaw:20270209T131500
+SUMMARY:OIN (w)
+LOCATION:101 65
+DESCRIPTION:Ochrona informacji niejawnych\nRodzaj: wykład\nProwadzący: S
+ udujko Leszek\nNr zajęć: 3/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:d0921cdda499b170d11a1250@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270209T133000
+DTEND;TZID=Europe/Warsaw:20270209T150500
+SUMMARY:kso (w)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: wykład\nProwadz
+ ący: Laszko Łukasz\nNr zajęć: 2/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:8f1c1d891e6315b090eb4e06@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270210T080000
+DTEND;TZID=Europe/Warsaw:20270210T093500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 1/7\nBlok
+ : 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f6de14ced7e746d377252fa8@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270210T095000
+DTEND;TZID=Europe/Warsaw:20270210T112500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 2/7\nBlok
+ : 2
+END:VEVENT
+BEGIN:VEVENT
+UID:8524ce1060db83b5800b1589@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270210T114000
+DTEND;TZID=Europe/Warsaw:20270210T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 3/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b372db6b0c207a325dd245dd@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270210T133000
+DTEND;TZID=Europe/Warsaw:20270210T150500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 4/13\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:62b7e3e6bcb484a5ae6081ec@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270211T080000
+DTEND;TZID=Europe/Warsaw:20270211T093500
+SUMMARY:OIN (w)
+LOCATION:101 65
+DESCRIPTION:Ochrona informacji niejawnych\nRodzaj: wykład\nProwadzący: S
+ udujko Leszek\nNr zajęć: 4/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2dee9ca9bfd31c286dde0be5@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270211T095000
+DTEND;TZID=Europe/Warsaw:20270211T112500
+SUMMARY:OIN (w)
+LOCATION:101 65
+DESCRIPTION:Ochrona informacji niejawnych\nRodzaj: wykład\nProwadzący: S
+ udujko Leszek\nNr zajęć: 5/5\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:f2814b978abdaedf03093b2a@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270212T080000
+DTEND;TZID=Europe/Warsaw:20270212T093500
+SUMMARY:kso (w)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: wykład\nProwadz
+ ący: Laszko Łukasz\nNr zajęć: 3/5\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:948c1da1f4095501138b040b@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270212T095000
+DTEND;TZID=Europe/Warsaw:20270212T112500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 5/13\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e0f87742d0b002b0fc0544@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270212T114000
+DTEND;TZID=Europe/Warsaw:20270212T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 6/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b466ad7e667d7913867872f8@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270215T080000
+DTEND;TZID=Europe/Warsaw:20270215T093500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 3/7\nBlok
+ : 1
+END:VEVENT
+BEGIN:VEVENT
+UID:36104bf5fc5aa6a59b7a1bd5@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270215T095000
+DTEND;TZID=Europe/Warsaw:20270215T112500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 4/7\nBlok
+ : 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f62cd9f7384b60bc82ca78@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270215T114000
+DTEND;TZID=Europe/Warsaw:20270215T131500
+SUMMARY:kso (w)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: wykład\nProwadz
+ ący: Laszko Łukasz\nNr zajęć: 4/5\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:0bff864c614a3483152da51d@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270215T133000
+DTEND;TZID=Europe/Warsaw:20270215T150500
+SUMMARY:kso (w)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: wykład\nProwadz
+ ący: Laszko Łukasz\nNr zajęć: 5/5\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:badc78052d84efb7b6667478@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270216T080000
+DTEND;TZID=Europe/Warsaw:20270216T093500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 7/13\nBlok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e7582ed3d9391d1c977089e8@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270216T095000
+DTEND;TZID=Europe/Warsaw:20270216T112500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 8/13\nBlok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:c174a616a2664b9c233417a6@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270216T114000
+DTEND;TZID=Europe/Warsaw:20270216T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 9/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:e0dda384939c0fcce2a3af19@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270217T080000
+DTEND;TZID=Europe/Warsaw:20270217T093500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 5/7\nBlok
+ : 1
+END:VEVENT
+BEGIN:VEVENT
+UID:1c04c71b53fe549a354b68ca@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270217T095000
+DTEND;TZID=Europe/Warsaw:20270217T112500
+SUMMARY:wst (w)
+LOCATION:101 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 6/7\nBlok
+ : 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d741056f6d6cb0304a0d402e@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270217T114000
+DTEND;TZID=Europe/Warsaw:20270217T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 10/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:205d5d3b409a22e744ff346e@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270217T133000
+DTEND;TZID=Europe/Warsaw:20270217T150500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 11/13\nBlok: 4
+END:VEVENT
+BEGIN:VEVENT
+UID:2f702bd2380ebf2f3fc1af5b@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270218T080000
+DTEND;TZID=Europe/Warsaw:20270218T093500
+SUMMARY:wst (w)
+LOCATION:106 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: wykład\nProwadzący: Kania Mieczysław\nNr zajęć: 7/7\nBlok
+ : 1
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1506680efe0b2210d94085@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270218T095000
+DTEND;TZID=Europe/Warsaw:20270218T112500
+SUMMARY:wst (ć)
+LOCATION:106 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: ćwiczenia\nProwadzący: Kania Mieczysław\nNr zajęć: 1/2\nB
+ lok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:67f883952ba7c42689b87bd9@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270218T114000
+DTEND;TZID=Europe/Warsaw:20270218T131500
+SUMMARY:wst (ć)
+LOCATION:106 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: ćwiczenia\nProwadzący: Kania Mieczysław\nNr zajęć: 2/2\nB
+ lok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:48d6dd58af7f84388f213e98@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270219T080000
+DTEND;TZID=Europe/Warsaw:20270219T093500
+SUMMARY:wst (L)
+LOCATION:011 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: laboratorium\nProwadzący: Laszko Łukasz\nNr zajęć: 1/2\nBl
+ ok: 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e96d94d0442c00aedbd4f8a4@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270219T095000
+DTEND;TZID=Europe/Warsaw:20270219T112500
+SUMMARY:wst (L)
+LOCATION:011 65
+DESCRIPTION:Weryfikacja i zarządzanie ryzykiem w syst. teleinformatycznyc
+ h\nRodzaj: laboratorium\nProwadzący: Laszko Łukasz\nNr zajęć: 2/2\nBl
+ ok: 2
+END:VEVENT
+BEGIN:VEVENT
+UID:3b025fc483e1e50212e81cfa@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270219T114000
+DTEND;TZID=Europe/Warsaw:20270219T131500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 12/13\nBlok: 3
+END:VEVENT
+BEGIN:VEVENT
+UID:9dabde422daf6f08459bd5f5@wat-plan
+DTSTAMP:20261222T070900Z
+DTSTART;TZID=Europe/Warsaw:20270219T133000
+DTEND;TZID=Europe/Warsaw:20270219T150500
+SUMMARY:kso (L)
+LOCATION:011 65
+DESCRIPTION:Konfiguracja systemów operacyjnych\nRodzaj: laboratorium\nPro
+ wadzący: Laszko Łukasz\nNr zajęć: 13/13\nBlok: 4
+END:VEVENT
+END:VCALENDAR
